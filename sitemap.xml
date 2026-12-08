@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://noise.suntine.link/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noise.suntine.link/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://noise.suntine.link/pl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://noise.suntine.link/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://noise.suntine.link/"/>
+  </url>
+  <url>
+    <loc>https://noise.suntine.link/pl/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noise.suntine.link/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://noise.suntine.link/pl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://noise.suntine.link/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://noise.suntine.link/"/>
+  </url>
+  <url>
+    <loc>https://noise.suntine.link/de/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noise.suntine.link/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://noise.suntine.link/pl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://noise.suntine.link/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://noise.suntine.link/"/>
+  </url>
+</urlset>
