@@ -14,6 +14,9 @@ const STORE = 'noise-settings';
 const st = { color: 'pink', vol: 55, soft: 20, timer: 0 };
 try { const s = JSON.parse(localStorage.getItem(STORE) || '{}'); for (const k in st) if (s[k] !== undefined) st[k] = s[k]; } catch (e) {}
 if (!COLORS.includes(st.color)) st.color = 'pink';
+// a landing page (e.g. /brown-noise/) starts on its own colour, whatever was stored
+const preset = document.documentElement.dataset.color;
+if (COLORS.includes(preset)) st.color = preset;
 const fromHash = location.hash.slice(1);
 if (COLORS.includes(fromHash)) st.color = fromHash;
 const save = () => { try { localStorage.setItem(STORE, JSON.stringify(st)); } catch (e) {} };

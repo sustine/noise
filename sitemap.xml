@@ -24,4 +24,124 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://noise.suntine.link/de/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noise.suntine.link/"/>
   </url>
+  <url>
+    <loc>https://noise.suntine.link/white-noise/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noise.suntine.link/white-noise/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://noise.suntine.link/pl/bialy-szum/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://noise.suntine.link/de/weisses-rauschen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://noise.suntine.link/white-noise/"/>
+  </url>
+  <url>
+    <loc>https://noise.suntine.link/pl/bialy-szum/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noise.suntine.link/white-noise/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://noise.suntine.link/pl/bialy-szum/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://noise.suntine.link/de/weisses-rauschen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://noise.suntine.link/white-noise/"/>
+  </url>
+  <url>
+    <loc>https://noise.suntine.link/de/weisses-rauschen/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noise.suntine.link/white-noise/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://noise.suntine.link/pl/bialy-szum/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://noise.suntine.link/de/weisses-rauschen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://noise.suntine.link/white-noise/"/>
+  </url>
+  <url>
+    <loc>https://noise.suntine.link/pink-noise/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noise.suntine.link/pink-noise/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://noise.suntine.link/pl/rozowy-szum/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://noise.suntine.link/de/rosa-rauschen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://noise.suntine.link/pink-noise/"/>
+  </url>
+  <url>
+    <loc>https://noise.suntine.link/pl/rozowy-szum/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noise.suntine.link/pink-noise/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://noise.suntine.link/pl/rozowy-szum/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://noise.suntine.link/de/rosa-rauschen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://noise.suntine.link/pink-noise/"/>
+  </url>
+  <url>
+    <loc>https://noise.suntine.link/de/rosa-rauschen/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noise.suntine.link/pink-noise/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://noise.suntine.link/pl/rozowy-szum/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://noise.suntine.link/de/rosa-rauschen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://noise.suntine.link/pink-noise/"/>
+  </url>
+  <url>
+    <loc>https://noise.suntine.link/brown-noise/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noise.suntine.link/brown-noise/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://noise.suntine.link/pl/brazowy-szum/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://noise.suntine.link/de/braunes-rauschen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://noise.suntine.link/brown-noise/"/>
+  </url>
+  <url>
+    <loc>https://noise.suntine.link/pl/brazowy-szum/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noise.suntine.link/brown-noise/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://noise.suntine.link/pl/brazowy-szum/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://noise.suntine.link/de/braunes-rauschen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://noise.suntine.link/brown-noise/"/>
+  </url>
+  <url>
+    <loc>https://noise.suntine.link/de/braunes-rauschen/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noise.suntine.link/brown-noise/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://noise.suntine.link/pl/brazowy-szum/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://noise.suntine.link/de/braunes-rauschen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://noise.suntine.link/brown-noise/"/>
+  </url>
+  <url>
+    <loc>https://noise.suntine.link/green-noise/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noise.suntine.link/green-noise/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://noise.suntine.link/pl/zielony-szum/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://noise.suntine.link/de/gruenes-rauschen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://noise.suntine.link/green-noise/"/>
+  </url>
+  <url>
+    <loc>https://noise.suntine.link/pl/zielony-szum/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noise.suntine.link/green-noise/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://noise.suntine.link/pl/zielony-szum/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://noise.suntine.link/de/gruenes-rauschen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://noise.suntine.link/green-noise/"/>
+  </url>
+  <url>
+    <loc>https://noise.suntine.link/de/gruenes-rauschen/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noise.suntine.link/green-noise/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://noise.suntine.link/pl/zielony-szum/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://noise.suntine.link/de/gruenes-rauschen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://noise.suntine.link/green-noise/"/>
+  </url>
+  <url>
+    <loc>https://noise.suntine.link/white-noise-for-babies/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noise.suntine.link/white-noise-for-babies/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://noise.suntine.link/pl/szum-dla-dziecka/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://noise.suntine.link/de/weisses-rauschen-baby/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://noise.suntine.link/white-noise-for-babies/"/>
+  </url>
+  <url>
+    <loc>https://noise.suntine.link/pl/szum-dla-dziecka/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noise.suntine.link/white-noise-for-babies/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://noise.suntine.link/pl/szum-dla-dziecka/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://noise.suntine.link/de/weisses-rauschen-baby/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://noise.suntine.link/white-noise-for-babies/"/>
+  </url>
+  <url>
+    <loc>https://noise.suntine.link/de/weisses-rauschen-baby/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noise.suntine.link/white-noise-for-babies/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://noise.suntine.link/pl/szum-dla-dziecka/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://noise.suntine.link/de/weisses-rauschen-baby/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://noise.suntine.link/white-noise-for-babies/"/>
+  </url>
 </urlset>
